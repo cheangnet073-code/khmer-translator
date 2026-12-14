@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khmer Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>អ្នកបកប្រែភាសាមកខ្មែរ</h1>
+
+    <label for="sourceLang">ភាសាដើម</label>
+    <select id="sourceLang">
+      <option value="en">អង់គ្លេស (English)</option>
+      <option value="th">ថៃ (Thai)</option>
+      <option value="zh">ចិន (Chinese)</option>
+      <option value="ja">ជប៉ុន (Japanese)</option>
+      <option value="fr">បារាំង (French)</option>
+    </select>
+
+    <textarea id="sourceText" rows="5" placeholder="វាយ ឬ Copy អត្ថបទបរទេសទីនេះ..."></textarea>
+
+    <button id="translateBtn" type="button">បកប្រែទៅជាភាសាខ្មែរ</button>
+
+    <label for="resultText">លទ្ធផលភាសាខ្មែរ</label>
+    <div id="resultText" class="result-box">លទ្ធផលនឹងបង្ហាញនៅទីនេះ...</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
